@@ -1,17 +1,17 @@
-/* 1102 Narc — offline shell.
-   In this preview bundle the worker lives under assets/, so its scope is
-   assets/. For the live domain, copy this file to the site root as sw.js
-   (the downloadable app bundle already places it there) and it will
-   control the whole site. */
-var CACHE = "1102-narc-v6";
+/* Goloptious / 1102 Narc — offline shell (site root). */
+var CACHE = "1102-narc-v7";
 var SHELL = [
-  "./icon-192.png",
-  "./icon-512.png",
-  "./icon-maskable-512.png",
-  "./apple-touch-icon.png",
+  "./",
+  "./index.html",
   "./manifest.webmanifest",
-  "./three.min.js",
-  "./hero.webp"
+  "./assets/hero.webp",
+  "./assets/logo.webp",
+  "./assets/three.min.js",
+  "./assets/favicon-64.png",
+  "./assets/icon-192.png",
+  "./assets/icon-512.png",
+  "./assets/icon-maskable-512.png",
+  "./assets/apple-touch-icon.png"
 ];
 self.addEventListener("install", function (event) {
   event.waitUntil(

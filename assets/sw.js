@@ -1,8 +1,4 @@
-/* 1102 Narc — offline shell.
-   In this preview bundle the worker lives under assets/, so its scope is
-   assets/. For the live domain, copy this file to the site root as sw.js
-   (the downloadable app bundle already places it there) and it will
-   control the whole site. */
+/* 1102 Narc — offline shell. */
 var CACHE = "1102-narc-v7";
 var SHELL = [
   "./icon-192.png",

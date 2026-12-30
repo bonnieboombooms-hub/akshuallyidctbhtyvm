@@ -1,5 +1,5 @@
-/* Goloptious / 1102 Narc — offline shell (site root). */
-var CACHE = "1102-narc-v7";
+/* Goloptious / 1102 Narc — offline shell (site root, scope ./). */
+var CACHE = "1102-narc-fresh-20261230";
 var SHELL = [
   "./",
   "./index.html",
